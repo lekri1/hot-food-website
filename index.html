@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Беляшная — вкуcные беляши</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>БЕЛЯШНАЯ</h1>
+            <div class="contacts">
+            <div> ☎️ +7 (999) 999-99-99</div>
+            <div>📍 Проспект Мира, 11/1</div>
+        </div>
+
+        <nav>
+            <button onclick="showPage('home')">Главная</button>
+            <button onclick="showPage('menu')">Меню</button>
+            <button onclick="showPage('orders')">Заказы</button>
+        </nav>
+    </header>
+
+    <section id="home" class="page">
+
+    <div class="hero">
+
+        <div class="hero-text">
+            <h2>Горячие беляши каждый день!</h2>
+
+            <p>
+                Свежая выпечка, вкусные закуски
+                и горячие напитки.
+                Заходите к нам за хорошим настроением!
+            </p>
+
+            <button onclick="showPage('menu')">
+                Посмотреть меню
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/belyashi.png" alt="Свежие беляши">
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="menu" class="page hidden">
+    <h2>Наше меню</h2>
+
+    <h3 class="category-title">Выпечка и закуски</h3>
+    <div class="products">
+
+        <div class="product">
+            <h3>Беляш</h3>
+            <p>Свежий беляш с мясной начинкой</p>
+            <p class="price">55 ₽</p>
+            <button onclick="addToCart('Беляш', 55)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Чебурек</h3>
+            <p>Хрустящий чебурек с начинкой</p>
+            <p class="price">55 ₽</p>
+            <button onclick="addToCart('Чебурек', 55)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Сосиска в тесте</h3>
+            <p>Сочная сосиска в румяном тесте</p>
+            <p class="price">55 ₽</p>
+            <button onclick="addToCart('Сосиска в тесте', 55)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Корн-дог</h3>
+            <p>Сосиска в хрустящей оболочке</p>
+            <p class="price">55 ₽</p>
+            <button onclick="addToCart('Корн-дог', 55)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Чизбургер</h3>
+            <p>Сытный бургер с сыром</p>
+            <p class="price">90 ₽</p>
+            <button onclick="addToCart('Чизбургер', 90)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Хот-дог (1 сосиска)</h3>
+            <p>Классический хот-дог</p>
+            <p class="price">90 ₽</p>
+            <button onclick="addToCart('Хот-дог (1 сосиска)', 90)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Хот-дог (2 сосиски)</h3>
+            <p>Большой хот-дог с двумя сосисками</p>
+            <p class="price">145 ₽</p>
+            <button onclick="addToCart('Хот-дог (2 сосиски)', 145)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Пицца</h3>
+            <p>Вкусная горячая пицца</p>
+            <p class="price">124 ₽</p>
+            <button onclick="addToCart('Пицца', 124)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Пирожки</h3>
+            <p>Пирожки с начинкой</p>
+            <p class="price">54 ₽</p>
+            <button onclick="addToCart('Пирожки', 54)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Булочка московская</h3>
+            <p>Свежая мягкая булочка</p>
+            <p class="price">50 ₽</p>
+            <button onclick="addToCart('Булочка московская', 50)">Добавить в заказ</button>
+        </div>
+
+    </div>
+
+    <h3 class="category-title">Блины</h3>
+    <div class="products">
+
+        <div class="product">
+            <h3>Блин без начинки</h3>
+            <p>Классический тонкий блин</p>
+            <p class="price">45 ₽</p>
+            <button onclick="addToCart('Блин без начинки', 45)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блины с мясом</h3>
+            <p>Блины с мясной начинкой</p>
+            <p class="price">72 ₽</p>
+            <button onclick="addToCart('Блины с мясом', 72)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блин с ветчиной и сыром</h3>
+            <p>Сытная начинка из ветчины и сыра</p>
+            <p class="price">70 ₽</p>
+            <button onclick="addToCart('Блин с ветчиной и сыром', 70)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блин со сметаной</h3>
+            <p>Блин со сметаной</p>
+            <p class="price">55 ₽</p>
+            <button onclick="addToCart('Блин со сметаной', 55)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блин со сгущёнкой</h3>
+            <p>Сладкий блин со сгущённым молоком</p>
+            <p class="price">55 ₽</p>
+            <button onclick="addToCart('Блин со сгущёнкой', 55)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блин с шоколадом</h3>
+            <p>Сладкий блин с шоколадом</p>
+            <p class="price">65 ₽</p>
+            <button onclick="addToCart('Блин с шоколадом', 65)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блин-дог с сосиской</h3>
+            <p>Блин с сосиской внутри</p>
+            <p class="price">100 ₽</p>
+            <button onclick="addToCart('Блин-дог с сосиской', 100)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Блин-дог с 2 сосисками</h3>
+            <p>Большой блин-дог</p>
+            <p class="price">155 ₽</p>
+            <button onclick="addToCart('Блин-дог с 2 сосисками', 155)">Добавить в заказ</button>
+        </div>
+
+    </div>
+
+    <h3 class="category-title">Напитки и продукты</h3>
+    <div class="products">
+        <div class="product">
+            <h3>Чай чёрный</h3>
+            <p>Горячий чёрный чай</p>
+            <p class="price">20 ₽</p>
+            <button onclick="addToCart('Чай чёрный', 20)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Чай с лимоном</h3>
+            <p>Чёрный чай с лимоном</p>
+            <p class="price">25 ₽</p>
+            <button onclick="addToCart('Чай с лимоном', 25)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Чай зелёный</h3>
+            <p>Горячий зелёный чай</p>
+            <p class="price">20 ₽</p>
+            <button onclick="addToCart('Чай зелёный', 20)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Кофе чёрный</h3>
+            <p>Ароматный чёрный кофе</p>
+            <p class="price">40 ₽</p>
+            <button onclick="addToCart('Кофе чёрный', 40)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Кофе со сливками</h3>
+            <p>Кофе с нежными сливками</p>
+            <p class="price">40 ₽</p>
+            <button onclick="addToCart('Кофе со сливками', 40)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Капучино</h3>
+            <p>Кофе с молочной пенкой</p>
+            <p class="price">45 ₽</p>
+            <button onclick="addToCart('Капучино', 45)">Добавить в заказ</button>
+        </div>
+
+        <div class="product">
+            <h3>Морс</h3>
+            <p>Морс в ассортименте</p>
+            <p class="price">83 ₽</p>
+            <button onclick="addToCart('Морс', 83)">Добавить в заказ</button>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="orders" class="page hidden">
+    <h2>Ваш заказ</h2>
+
+    <div id="cart-items"></div>
+
+    <h3 id="total">Итого: 0 ₽</h3>
+
+    <button onclick="checkout()">Оформить заказ</button>    
+    <div id="checkout-form" class="hidden">
+    <h3>Оформление заказа</h3>
+
+    <input type="text" id="customer-name" placeholder="Ваше имя">
+    <input type="tel" id="customer-phone" placeholder="Номер телефона">
+
+    <button onclick="confirmOrder()">Подтвердить заказ</button>
+</div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
